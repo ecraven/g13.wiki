@@ -1,3 +1,3 @@
 Welcome to the g13 wiki!
 
-.bind file examples
+[.bind-File-Example:-Distinct---Four-Way-Stickzones](.bind-File-Example:-Distinct---Four-Way-Stickzones)
